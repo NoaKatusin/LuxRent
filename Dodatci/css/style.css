@@ -1,0 +1,127 @@
+:root{
+  --bg:#0b0f17;
+  --panel:#121a2a;
+  --panel2:#0f1524;
+  --text:#e9eefc;
+  --muted:#a9b4d0;
+  --brand:#4f7cff;
+  --brand2:#78e6d2;
+  --border: rgba(255,255,255,.09);
+}
+
+*{ box-sizing:border-box; }
+
+body{
+  margin:0;
+  color:var(--text);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background-color: #4266a8;
+
+
+}
+
+a{ color:inherit; text-decoration:none; }
+a:hover{ color:var(--brand2); }
+
+.navbar{
+  background: rgba(18,26,42,.82) !important;
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(10px);
+}
+
+.brand{
+  display:flex; align-items:center; gap:10px;
+}
+.brand img{ width:34px; height:34px; }
+
+.cardx{
+  background: linear-gradient(180deg, rgba(18,26,42,.95), rgba(15,21,36,.95));
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+
+.muted{ color:var(--muted); }
+
+.btn-brand{
+  background: linear-gradient(90deg, var(--brand), var(--brand2));
+  border: none;
+  color:#0b0f17;
+  font-weight: 800;
+}
+.btn-brand:hover{ filter: brightness(1.06); }
+
+.hero{
+  overflow:hidden;
+  border-radius: 22px;
+  border: 1px solid var(--border);
+}
+.hero-img{
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 22px;
+}
+
+
+.badge-soft{
+  display:inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,.06);
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+hr.sep{
+  border:0;
+  height:1px;
+  background: var(--border);
+  margin: 18px 0;
+}
+
+.form-control, .form-select, textarea{
+  background: rgba(15,21,36,.75);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+.form-control:focus, .form-select:focus, textarea:focus{
+  box-shadow: 0 0 0 .2rem rgba(79,124,255,.25);
+  border-color: rgba(79,124,255,.55);
+}
+
+.table{
+  color: var(--text);
+}
+.table td, .table th{ border-color: var(--border) !important; }
+
+footer{
+  border-top: 1px solid var(--border);
+  padding: 24px 0;
+  margin-top: 56px;
+  color: var(--muted);
+}
+
+.smallnote{
+  font-size: .92rem;
+  color: var(--muted);
+}
+.featured-photo{
+    width: 100%;
+    margin: 30px 0 40px 0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.featured-photo img{
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.autorska-sekcija {
+    padding: 40px 20px;
+    text-align: center;
+}

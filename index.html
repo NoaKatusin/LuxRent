@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LuxRent | Rent-a-car</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="Dodatci/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand brand" href="index.html">
+      <img src="Dodatci/svg/Logo.svg" alt="LuxRent logo">
+      <span class="fw-bold">LuxRent</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div id="nav" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto gap-lg-2">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Naslovnica</a></li>
+        <li class="nav-item"><a class="nav-link" href="vozila.html">Vozila</a></li>
+        <li class="nav-item"><a class="nav-link" href="cjenik.html">Cjenik</a></li>
+        <li class="nav-item"><a class="nav-link" href="rezervacija.html">Rezervacija</a></li>
+        <li class="nav-item"><a class="nav-link" href="uvjeti.html">Uvjeti</a></li>
+        <li class="nav-item"><a class="nav-link" href="onama.html">O nama</a></li>
+        <li class="nav-item"><a class="nav-link" href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<header class="container my-4">
+  <div class="hero cardx">
+    <img src="Dodatci/slike/Hero.jpg" alt="LuxRent vozila" class="hero-img">
+
+    <div class="p-4 p-lg-5">
+      <span class="badge-soft">Premium najam vozila</span>
+      <h1 class="fw-bold mt-3">Najam auta bez stresa.</h1>
+      <p class="muted mb-4">
+        LuxRent je rent-a-car usluga koja stavlja fokus na jednostavnost: jasno prikazane cijene, uredna vozila i brzu
+        online rezervaciju. Bilo da ti treba auto za grad, putovanje ili poslovni sastanak – odabereš kategoriju i voziš.
+      </p>
+
+      <div class="d-flex gap-2 flex-wrap">
+        <a class="btn btn-brand px-4" href="rezervacija.html">Rezerviraj odmah</a>
+        <a class="btn btn-outline-light px-4" href="vozila.html">Pregled vozila</a>
+        <a class="btn btn-outline-light px-4" href="cjenik.html">Cjenik</a>
+      </div>
+
+      <hr class="sep">
+
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="cardx p-4 h-100">
+            <h5 class="fw-bold mb-2">Brza rezervacija</h5>
+            <p class="muted mb-0">
+              Rezervaciju napraviš u par klikova. Odaberi datum, kategoriju i dodatne opcije – bez kompliciranja.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="cardx p-4 h-100">
+            <h5 class="fw-bold mb-2">Transparentne cijene</h5>
+            <p class="muted mb-0">
+              Cjenik je jasan, a opcije su navedene unaprijed. Znaš što dobivaš prije nego pošalješ upit.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="cardx p-4 h-100">
+            <h5 class="fw-bold mb-2">Sigurnost i urednost</h5>
+            <p class="muted mb-0">
+              Vozila se redovno održavaju, a korisnička podrška je dostupna za pitanja oko najma i uvjeta.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <hr class="sep">
+
+      <h2 class="fw-bold mb-2">Promo video</h2>
+      <video class="w-100 rounded-4" controls>
+        <source src="Dodatci/video/WebVideo.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</header>
+
+<footer>
+  <div class="container d-flex flex-wrap justify-content-between gap-2">
+    <div>© <span id="god"></span> LuxRent</div>
+  </div>
+</footer>
+
+<script src="Dodatci/js/main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
